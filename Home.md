@@ -6,4 +6,4 @@ Plans for this repository in the near future can be found on this [github projec
 
 # Intro
 
-All this examples provides to make it easier for users and other developers to understand how the library works. You need to clone or download our library and unpack in your working directory. Installation guide you can find in the README.md file or in the main repository page.
+All this examples provides to make it easier for users and other developers to understand how the library works. You need to clone or download our library and unpack in your working directory. Installation guide you can find in the [README.md](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/README.md) file or in the [main repository page](https://github.com/robot-lab/tinkoff-optimization-of-procurement).
