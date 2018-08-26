@@ -180,7 +180,7 @@ Shell has methods:
 
 `train` method passes files to parser and take formatted data from it, then this data pass to model class. Can pass to model training and validation set if user specify proportion flag for parser in config.
 
-`predict` method works same as `train`. Also save predictions data from model.
+`predict` method works similar to `train`. Also save predictions data from model.
 
 `test` method calles tester `test` method to calculate metric value and return it. If there are no data to test method returns `tuple` with `None`s.
 
