@@ -2,6 +2,8 @@
 
 At this page you can know about main working classes which make up the core of the library: [`IModel`](https://github.com/robot-lab/tinkoff-optimization-of-procurement/wiki/Class-overview/#imodel), [`IParser`](https://github.com/robot-lab/tinkoff-optimization-of-procurement/wiki/Class-overview/#iparser), [`IMetric`](https://github.com/robot-lab/tinkoff-optimization-of-procurement/wiki/Class-overview/#imetric), [`Tester`](https://github.com/robot-lab/tinkoff-optimization-of-procurement/wiki/Class-overview/#tester), [`ConfigParser`](https://github.com/robot-lab/tinkoff-optimization-of-procurement/wiki/Class-overview/#configparser) and connecting all these classes [`Shell`](https://github.com/robot-lab/tinkoff-optimization-of-procurement/wiki/Class-overview/#shell).
 
+NOTE! During this page I use examples with function signatures. If signature does not have `->` then function return nothing (`None` in Python).
+
 ## IModel [[source](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/mlalgorithms/models/model.py)]
 
 This abstract class provides interface for all model classes. They must contains at least 2 methods:
@@ -47,7 +49,7 @@ This methods should used for parsing input data and processing them. Also `get_*
 
 There are some default parsers which we use in data analyse.
 
-Now we mixed interface with some additional task-specific abstract methods but we have plans to refactoring this pack of classes.
+NOTE! Now we mixed interface with some additional task-specific abstract methods but we have plans to refactoring this pack of classes.
 
 ## IMetric [[source](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/mlalgorithms/tester.py)]
 
@@ -197,4 +199,4 @@ sh.predict(test_set_filename, menu_filename)
 sh.output(output_filename)
 ```
 
-Now we mixed interface with some additional task-specific abstract methods but we have plans to refactoring this class and separate third-party logic.
+NOTE! Now we mixed interface with some additional task-specific abstract methods but we have plans to refactoring this class and separate third-party logic.
