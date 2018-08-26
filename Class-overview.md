@@ -2,7 +2,7 @@
 
 At this page you can know about main working classes which make up the core of the library: [`IModel`](https://github.com/robot-lab/tinkoff-optimization-of-procurement/wiki/Class-overview/#imodel), [`IParser`](https://github.com/robot-lab/tinkoff-optimization-of-procurement/wiki/Class-overview/#iparser), [`IMetric`](https://github.com/robot-lab/tinkoff-optimization-of-procurement/wiki/Class-overview/#imetric), [`Tester`](https://github.com/robot-lab/tinkoff-optimization-of-procurement/wiki/Class-overview/#tester), [`ConfigParser`](https://github.com/robot-lab/tinkoff-optimization-of-procurement/wiki/Class-overview/#configparser) and connecting all these classes [`Shell`](https://github.com/robot-lab/tinkoff-optimization-of-procurement/wiki/Class-overview/#shell).
 
-## IModel [source](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/mlalgorithms/models/model.py)
+## IModel [[source](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/mlalgorithms/models/model.py)]
 
 This abstract class provides interface for all model classes. They must contains at least 2 methods:
 
@@ -31,7 +31,7 @@ labels = [
 
 There are some default models which we use in data analyse.
 
-## IParser [source](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/mlalgorithms/parsers/parser.py)
+## IParser [[source](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/mlalgorithms/parsers/parser.py)]
 
 This abstract class provides interface for all parser classes. They must contains at least 7 methods:
 
@@ -49,7 +49,7 @@ There are some default parsers which we use in data analyse.
 
 Now we mixed interface with some additional task-specific abstract methods but we have plans to refactoring this pack of classes.
 
-## IMetric [source](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/mlalgorithms/tester.py)
+## IMetric [[source](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/mlalgorithms/tester.py)]
 
 This abstract class provides interface for all metric classes. They must contains at least 1 methods:
 
@@ -65,7 +65,7 @@ def __init__(self, border):
     ...
 ```
 
-## Tester [source](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/mlalgorithms/tester.py)
+## Tester [[source](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/mlalgorithms/tester.py)]
 
 This class provides methods for testing and taking quality control of your models predictions. Class does not contain any methods for calculating metrics. But it can use subclasses of `IMetric` class.
 
@@ -76,7 +76,7 @@ Class contains only 2 methods:
 
 Test method call metric method which calculates value. Another method compare this value with border which defines by user in config file.
 
-## ConfigParser [source](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/mlalgorithms/parsers/config_parsers.py)
+## ConfigParser [[source](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/mlalgorithms/parsers/config_parsers.py)]
 
 First of all, this class is not subclass of `IParser`. It used to parsed config file for models, other data parsers and Shell.
 
@@ -156,7 +156,7 @@ Required parameters:
 
 Parameters for models and parsers pass to their constructors with support of the `Shell`.
 
-## Shell [source](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/mlalgorithms/shell.py)
+## Shell [[source](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/mlalgorithms/shell.py)]
 
 Now time for serious talks! This is main worker class in our library.
 
