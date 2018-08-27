@@ -57,7 +57,7 @@ This abstract class provides interface for all metric classes. They must contain
 
 - `test(validation_labels: list, predictions: list, **kwargs): -> float`
 
-Test method calculate metric value.
+Test method calculates metric value.
 
 ATTENTION! If you want to write own constructor for your metric, you need to take one `float` parameter `border` which must be in `[0.0, 1.0]` and rethrow it to parent constructor:
 
@@ -76,7 +76,7 @@ Class contains only 2 methods:
 - `test(validation_labels: list, predictions: list, **kwargs) -> float`
 - `quality_control(validation_labels: list, predictions: list) -> bool`
 
-Test method call metric method which calculates value. Another method compare this value with border which defines by user in config file.
+Test method calles metric method which calculates value. Another method compares this value with border which defines by user in config file.
 
 ## ConfigParser [[source](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/mlalgorithms/parsers/config_parsers.py)]
 
