@@ -31,7 +31,7 @@ labels = [
 ]
 ```
 
-There are some default models which we use in data analyse.
+There are some default models which we use in data analyses.
 
 ## IParser [[source](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/mlalgorithms/parsers/parser.py)]
 
@@ -47,7 +47,7 @@ This abstract class provides interface for all parser classes. They must contain
 
 This methods should used for parsing input data and processing them. Also `get_*` methods used to provide data for model.
 
-There are some default parsers which we use in data analyse.
+There are some default parsers which we use in data analyses.
 
 NOTE! Now we mixed interface with some additional task-specific abstract methods but we have plans to refactoring this pack of classes.
 
@@ -59,7 +59,7 @@ This abstract class provides interface for all metric classes. They must contain
 
 Test method calculates metric value.
 
-ATTENTION! If you want to write own constructor for your metric, you need to take one `float` parameter `border` which must be in `[0.0, 1.0]` and rethrow it to parent constructor:
+ATTENTION! If you want to write own constructor for your metric, you need to take one `float` parameter `border` which must be in `[0.0, 1.0]` and re-throw it to parent constructor:
 
 ```python
 def __init__(self, border):
@@ -76,7 +76,7 @@ Class contains only 2 methods:
 - `test(validation_labels: list, predictions: list, **kwargs) -> float`
 - `quality_control(validation_labels: list, predictions: list) -> bool`
 
-Test method calles metric method which calculates value. Another method compares this value with border which defines by user in config file.
+Test method calls metric method which calculates value. Another method compares this value with border which defines by user in config file.
 
 ## ConfigParser [[source](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/mlalgorithms/parsers/config_parsers.py)]
 
@@ -182,7 +182,7 @@ Shell has methods:
 
 `predict` method works similar to `train`. Also save predictions data from model.
 
-`test` method calles tester `test` method to calculate metric value and return it. If there are no data to test method returns `tuple` with `None`s.
+`test` method calls tester `test` method to calculate metric value and return it. If there are no data to test method returns `tuple` with `None`s.
 
 `output` method formats predicts data and save them to file. If there are no data to output method does nothing.
 
