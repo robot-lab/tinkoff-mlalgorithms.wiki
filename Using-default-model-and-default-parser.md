@@ -17,7 +17,7 @@ Shell's constructor can take existing model name and load model from file. Also 
 
 ## Example
 
-```py
+```python
 sh = Shell()
 sh.train(train_set_filename)
 test_result, quality = sh.test()
