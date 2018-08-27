@@ -17,7 +17,7 @@ Second method get only one list with samples and should predict results and retu
 
 Example of input data for both methods (using tinkoff cafe challenge data):
 
-```py
+```python
 samples = [
     [1, 17, 1],
     [2, 17, 1],
@@ -61,7 +61,7 @@ Test method calculate metric value.
 
 ATTENTION! If you want to write own constructor for your metric, you need to take one `float` parameter `border` which must be in `[0.0, 1.0]` and rethrow it to parent constructor:
 
-```py
+```python
 def __init__(self, border):
     super().__init__(border)
     ...
@@ -190,7 +190,7 @@ Shell has methods:
 
 Here is the simplest example of execution:
 
-```py
+```python
 sh = Shell()
 sh.train(train_set_filename)
 test_result, quality = sh.test()
