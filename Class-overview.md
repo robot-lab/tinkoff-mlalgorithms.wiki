@@ -6,7 +6,7 @@ NOTE! During this page I use examples with function signatures. If signature doe
 
 ## IModel [[source](https://github.com/robot-lab/tinkoff-optimization-of-procurement/blob/master/mlalgorithms/models/model.py)]
 
-This abstract class provides interface for all model classes. They must contains at least 2 methods:
+This abstract class provides interface for all model classes. They should contains 2 methods:
 
 - `train(samples: list, labels: list, **kwargs)`
 - `predict(samples: list, **kwargs) -> list`
@@ -14,6 +14,18 @@ This abstract class provides interface for all model classes. They must contains
 First method get two lists with samples and labels for this samples and should use it for training model.
 
 Second method get only one list with samples and should predict results and return list with predictions.
+
+If you want only to use some existing model with your own parameters you need to create class and pass to IModel constructor instance of model object:
+
+```python
+class MyModel(IModel):
+
+	def __init__(self, **kwargs):
+		super().__init__(SomeMoodel(**kwargs))
+
+```
+
+Remember that Shell class can get parameters from ConfigParser and pass them to your model constructor. That's why cnstructor must contains `**kwargs` in signature. And if you call `train` or `predict` methods from IModel would be called.
 
 Example of input data for both methods (using tinkoff cafe challenge data):
 
@@ -88,55 +100,62 @@ Now we can briefly watch structure of config file:
 
 ```json
   "selected_model": "SelectedModelClass",
-  "models": [
+  "models":
+  {
+    "ModelClass1":
     {
       "model_module_name": "mlalgorithms.models.model_module1",
-      "model_name": "ModelClass1",
+      "model_name": "",
 
-      "model_params": {
+      "model_params":
+      {
 
       }
     },
 
+    "ModelClass2":
     {
       "model_module_name": "mlalgorithms.models.model_module2",
-      "model_name": "ModelClass2",
 
-      "model_params": {
+      "model_params":
+      {
 
       }
     }
-  ],
+  },
 
   "selected_parser": "SelectedParserClass",
-  "parsers": [
+  "parsers":
+  {
+    "ParserClass1":
     {
       "parser_module_name": "mlalgorithms.parsers.parser_module1",
-      "parser_name": "ParserClass1",
 
-      "parser_params": {
+      "parser_params":
+      {
 
       }
     },
 
+    "ParserClass2":
     {
       "parser_module_name": "mlalgorithms.parsers.parser_module2",
-      "parser_name": "ParserClass2",
 
-      "parser_params": {
+      "parser_params":
+      {
 
       }
     }
-  ],
+  },
 
   "selected_metric": "selected_metric_name",
-  "tester_params": [
-    {
+  "tester_params":
+  {
 
-    }
-  ],
+  },
 
-  "metrics": {
+  "metrics":
+  {
     "metric_1": "MetricClass1",
     "metric_2": "MetricClass2"
   },
