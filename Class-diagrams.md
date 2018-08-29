@@ -4,12 +4,12 @@ Here we presented class diagrams of our library.
 
 ## Brief class diagram
 
-![Brief class diagram](https://lh3.googleusercontent.com/2uhr70Y7JxbAqskg-vIRSVLodUvjbxf-kNb9T-A6sQkKrrV3aJftKu91p3U4almR_8eenluv0DGjnWGlXFYM=w1853-h951)
+![Brief class diagram](https://lh4.googleusercontent.com/DAElzujcxt1Wh89Fozt0LkeRFxtULDIL5PYiLZTsrxAZt4pcFfUprK9O76IHPQ8ySv7DmNhQKTTljiiWHMjX=w1920-h1012-rw)
 
 ## Full class diagram
 
-![Full class diagram](https://lh3.googleusercontent.com/fshetUXZzz0ZWJ2OsX1LmvqmdohsDicghGKLrWbcnhTa0BydYK400THyxJwlEGnmAM5ScZZ6bnC1Zs9k-Qmu=w1853-h951)
+![Full class diagram](https://lh4.googleusercontent.com/ci6Mu6z4xmJZPt-QLH3cjXFa4_LWHv7QkNGvH8GMn8JeG9D2A7EFc7rQddOiZtg0BKAy_FNN3lFIfNbSWfF5=w1920-h1012-rw)
 
 ## Organic class diagram
 
-![Organic class diagram](https://lh4.googleusercontent.com/1ZXcZ4cOt73TTGNHz4c2HJPSvjgwkzniuYJuDPB37xN9xAl3e7R-TZRUL_14A7GfzWyoN7FkN8vu_k2U7oBm=w1853-h951)
+![Organic class diagram](https://lh3.googleusercontent.com/FAmbCLqFLl1KPVJinI0kw9mw-g7nTXUo0ix93MUZTgnh1wdDPGMzBWoLi0nfPf61ywi77j7W9D4cKz5Uep8X=w1920-h1012-rw)
