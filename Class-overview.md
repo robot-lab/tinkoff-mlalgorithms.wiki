@@ -15,17 +15,17 @@ First method get two lists with samples and labels for this samples and should u
 
 Second method get only one list with samples and should predict results and return list with predictions.
 
-If you want only to use some existing model with your own parameters you need to create class and pass to IModel constructor instance of model object:
+If you want only to use some existing model with your own parameters you need to create class and pass to parent constructor instance of model object. Also we have simple implementation of `IModel` interface as `SimpleModel` and you can use `train` and `predict` methods from this class:
 
 ```python
-class MyModel(IModel):
+class MyModel(SimpleModel):
 
 	def __init__(self, **kwargs):
 		super().__init__(SomeMoodel(**kwargs))
 
 ```
 
-Remember that Shell class can get parameters from ConfigParser and pass them to your model constructor. That's why cnstructor must contains `**kwargs` in signature. And if you call `train` or `predict` methods from IModel would be called.
+Remember that `Shell` class can get parameters from `ConfigParser` and pass them to your model constructor. That's why constructor must contains `**kwargs` in signature. And if you call `train` or `predict` methods from `SimpleModel` would be called.
 
 Example of input data for both methods (using tinkoff cafe challenge data):
 
@@ -57,7 +57,7 @@ This abstract class provides interface for all parser classes. They must contain
 - `get_validation_data()`
 - `get_test_data()`
 
-This methods should used for parsing input data and processing them. Also `get_*` methods used to provide data for model.
+This methods should used for parsing input data and processing them. Also `get_*` methods used to provide data for model. Our library has `SimpleParser` which is not subclass of `IParser` but provides some useful basic methods for parsing.
 
 There are some default parsers which we use in data analyses.
 
